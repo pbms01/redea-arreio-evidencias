@@ -1,0 +1,2 @@
+# Sem conversão de quebras de linha, para que o MANIFEST.sha256 confira em qualquer sistema.
+* -text

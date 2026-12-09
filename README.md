@@ -28,6 +28,7 @@ O GitHub registra o fork como derivado de victorfernandesraton/apoia, cópia de 
 | `indice-notas.md` | Cada remissão das notas 53 a 85 com permalink no commit exato e as linhas citadas |
 | `fontes/apoia`, `fontes/prompts` | Submódulos fixados nos commits citados (c50da5e e 0b092df), que apontam para as cópias públicas sem copiar o conteúdo |
 | `evidencias/github-api/` | Respostas da API pública do GitHub, capturadas em 9 dez. 2026, sem autenticação, para as fontes e para as demais cópias públicas encontradas; a de trf2-jus-br/apoia devolve 404 |
+| `fontes/` | Fontes do artigo lidas no original pelo autor, coletadas segundo `fontes/PROTOCOLO.md`: cópia integral dos atos oficiais e das obras com licença que permite redistribuição, e hash das demais, com origem, data e licença em `fontes/registro.csv` |
 | `evidencias/software-heritage.md` | Situação dos arquivamentos, snapshots e SWHID dos commits citados |
 | `evidencias/historico/` | Lista dos commits de terceiro ausentes do histórico oficial e o diff de lib/proc/process.ts entre f317327 e 753182a |
 | `evidencias/contagem-prompts-0b092df.txt` | Saída de `scripts/contar_prompts.py` (84 prompts: 4 padrão, 15 beta-teste, 46 ocultos, 19 sem marcação), base da nota 55 |
@@ -40,7 +41,7 @@ Este pacote não copia o código do ApoIA nem os prompts. O histórico do códig
 
 ## Preservação independente
 
-Os arquivamentos no Software Heritage de pbms01/apoia, trf2-jus-br/prompts e victorfernandesraton/apoia, pedidos em 9 dez. 2026, terminaram com visita completa. Os snapshots, os SWHID de cada commit citado e os pedidos posteriores (danilaruiva-droid/apoia, crivano/apoia-manual e pbms01/prompts) estão em `evidencias/software-heritage.md`. O repositório oficial trf2-jus-br/apoia nunca foi arquivado pelo Software Heritage. O fork pbms01/prompts, criado em 9 dez. 2026, é segunda cópia pública do banco de prompts.
+Os arquivamentos no Software Heritage de pbms01/apoia, trf2-jus-br/prompts e victorfernandesraton/apoia, pedidos em 9 dez. 2026, terminaram com visita completa. Os snapshots, os SWHID de cada commit citado e os arquivamentos posteriores de danilaruiva-droid/apoia, crivano/apoia-manual e pbms01/prompts, também concluídos, estão em `evidencias/software-heritage.md`. O repositório oficial trf2-jus-br/apoia nunca foi arquivado pelo Software Heritage. O fork pbms01/prompts, criado em 9 dez. 2026, é segunda cópia pública do banco de prompts.
 
 ## Como verificar
 

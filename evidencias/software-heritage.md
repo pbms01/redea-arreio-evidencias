@@ -7,9 +7,9 @@ Consultado em 9 dez. 2026 pela API pública (https://archive.softwareheritage.or
 | https://github.com/pbms01/apoia | 2743117 | succeeded, visita full | 2026-12-09T01:19:48Z | swh:1:snp:89ea6bdc86c11049ad27a6244775ff45def57cf8 |
 | https://github.com/trf2-jus-br/prompts | 2743118 | succeeded, visita full | 2026-12-09T01:19:48Z | swh:1:snp:cfa4c386028cbcdbd2092d020da6886d7b7a88fc |
 | https://github.com/victorfernandesraton/apoia | 2743119 | succeeded, visita full | 2026-12-09T01:19:58Z | swh:1:snp:544dee668d1688f8f3dbb57eca8c216fd6533f02 |
-| https://github.com/danilaruiva-droid/apoia | 2743140 | pendente em 2026-12-09T01:35Z | | |
-| https://github.com/crivano/apoia-manual | 2743141 | pendente em 2026-12-09T01:35Z | | |
-| https://github.com/pbms01/prompts | 2743142 | pendente em 2026-12-09T01:35Z | | |
+| https://github.com/danilaruiva-droid/apoia | 2743140 | succeeded, visita full | 2026-12-09T01:35:45Z | swh:1:snp:05f9045e97c5a33106bddc69387518aad3642ce5 |
+| https://github.com/crivano/apoia-manual | 2743141 | succeeded, visita full | 2026-12-09T01:35:45Z | swh:1:snp:c94fdafffda1a2a8e05e0b9dc40e04e6d931d456 |
+| https://github.com/pbms01/prompts | 2743142 | succeeded, visita full | 2026-12-09T01:35:45Z | swh:1:snp:4cc15f0c555ba7f5088e3eaa0157ab5535dcf2e5 |
 
 ## SWHID dos commits citados
 
