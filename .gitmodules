@@ -1,0 +1,6 @@
+[submodule "fontes/apoia"]
+	path = fontes/apoia
+	url = https://github.com/pbms01/apoia.git
+[submodule "fontes/prompts"]
+	path = fontes/prompts
+	url = https://github.com/trf2-jus-br/prompts.git

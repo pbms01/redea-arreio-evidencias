@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-12-09T01:21:56.711Z",
+  "via": "browser fetch, unauthenticated, https://api.github.com/repos/{owner}/{repo}",
+  "repo": "trf2-jus-br/apoia",
+  "http_status": 404,
+  "body": {
+    "message": "Not Found",
+    "status": "404"
+  }
+}

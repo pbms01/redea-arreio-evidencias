@@ -1,0 +1,28 @@
+{
+ "captured_at": "2026-12-09T01:36:12.184Z",
+ "via": "browser fetch, unauthenticated, https://api.github.com/repos/ma-serra/apoia-vector",
+ "repo": "ma-serra/apoia-vector",
+ "http_status": 200,
+ "body": {
+  "id": 1439256379,
+  "node_id": "R_kgDOVclPOw",
+  "name": "apoia-vector",
+  "full_name": "ma-serra/apoia-vector",
+  "private": false,
+  "owner": {
+   "login": "ma-serra",
+   "id": 133356676,
+   "type": "User"
+  },
+  "fork": false,
+  "created_at": "2026-10-30T04:04:30Z",
+  "updated_at": "2026-10-30T04:04:31Z",
+  "pushed_at": "2026-09-16T18:55:08Z",
+  "homepage": "https://apoia-vector.vercel.app",
+  "size": 499,
+  "license": null,
+  "visibility": "public",
+  "default_branch": "main",
+  "network_count": 0
+ }
+}

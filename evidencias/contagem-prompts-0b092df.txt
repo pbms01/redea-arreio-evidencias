@@ -1,0 +1,5 @@
+total 84
+beta-teste 15
+oculto 46
+padrao 4
+sem marcação 19

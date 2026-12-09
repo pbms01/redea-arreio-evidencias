@@ -1,0 +1,30 @@
+{
+ "captured_at": "2026-12-09T01:36:12.184Z",
+ "via": "browser fetch, unauthenticated, https://api.github.com/repos/crivano/apoia-manual",
+ "repo": "crivano/apoia-manual",
+ "http_status": 200,
+ "body": {
+  "id": 976102756,
+  "node_id": "R_kgDOOi4lZA",
+  "name": "apoia-manual",
+  "full_name": "crivano/apoia-manual",
+  "private": false,
+  "owner": {
+   "login": "crivano",
+   "id": 4137623,
+   "type": "User"
+  },
+  "fork": false,
+  "created_at": "2025-05-01T13:54:26Z",
+  "updated_at": "2026-10-09T21:43:28Z",
+  "pushed_at": "2026-10-09T21:43:24Z",
+  "size": 820,
+  "language": "JavaScript",
+  "license": null,
+  "visibility": "public",
+  "default_branch": "main",
+  "archived": false,
+  "forks_count": 2,
+  "network_count": 2
+ }
+}
