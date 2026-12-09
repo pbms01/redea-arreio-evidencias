@@ -1,11 +1,24 @@
 {
   "title": "Evidências de \"A rédea é parte do arreio: harnesses de agentes e a questão de quem controla a IA judicial\"",
   "upload_type": "dataset",
-  "creators": [{"name": "Mourão, Pedro"}],
+  "creators": [
+    {
+      "name": "Mourão, Pedro"
+    }
+  ],
   "language": "por",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "keywords": ["inteligência artificial", "Poder Judiciário", "harness", "ApoIA", "prova digital", "cadeia de custódia", "OpenTimestamps", "Software Heritage"],
-  "description": "<p>Pacote de verificação do artigo \"A rédea é parte do arreio\". Liga cada remissão das notas 53 a 85 ao commit exato do código-fonte do ApoIA (TRF2) e do banco de prompts, prova a divergência de cópias de terceiros, registra os arquivamentos no Software Heritage e reúne as fontes do artigo lidas no original pelo autor.</p><p>A integridade é dada por MANIFEST.sha256, ancorado no Bitcoin por carimbos OpenTimestamps (MANIFEST.sha256.ots e CARIMBO.md), e pode ser refeita com scripts/verificar.sh.</p><p>Licença: CC BY 4.0 vale apenas para o material próprio (README, índice, scripts, registro e capturas). As fontes em fontes/ conservam cada uma a sua licença ou regime, indicado em fontes/registro.csv; atos oficiais não têm proteção autoral (Lei 9.610/1998, art. 8º, IV). O código do ApoIA não é redistribuído, porque seu histórico contém segredos de configuração; os submódulos apenas apontam para as cópias públicas.</p>",
+  "keywords": [
+    "inteligência artificial",
+    "Poder Judiciário",
+    "harness",
+    "ApoIA",
+    "prova digital",
+    "cadeia de custódia",
+    "OpenTimestamps",
+    "Software Heritage"
+  ],
+  "description": "<p>Pacote de verificação do artigo \"A rédea é parte do arreio\". Liga cada remissão das notas 53 a 85 ao commit exato do código-fonte do ApoIA (TRF2) e do banco de prompts, prova a divergência de cópias de terceiros, registra os arquivamentos no Software Heritage e reúne as fontes do artigo lidas no original pelo autor.</p><p>A integridade é dada por MANIFEST.sha256, ancorado no Bitcoin por carimbos OpenTimestamps (MANIFEST.sha256.ots e CARIMBO.md), e pode ser refeita com scripts/verificar.sh.</p><p>Licença: CC BY 4.0 vale apenas para o material próprio (README, índice, scripts, registro e capturas). As fontes em fontes/ conservam cada uma a sua licença ou regime, indicado em fontes/registro.csv, entre elas CC BY-NC 4.0 (Pereira, 2026) e CC BY-NC-SA 4.0 (Cobbe, Veale e Singh, 2023), que não admitem uso comercial; atos oficiais não têm proteção autoral (Lei 9.610/1998, art. 8º, IV). O código do ApoIA não é redistribuído, porque seu histórico contém segredos de configuração; os submódulos apenas apontam para as cópias públicas.</p>",
   "notes": "Os efeitos descritos no artigo a partir do código do ApoIA são formulados como hipótese, sob a premissa ficta de que esse código operasse em produção. Nada neste pacote imputa ao tribunal negligência ou ineficiência."
 }
