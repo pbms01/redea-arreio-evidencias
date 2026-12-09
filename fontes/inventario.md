@@ -1,6 +1,6 @@
 # Inventário de fontes do artigo "A rédea é parte do arreio"
 
-Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 72 entradas. Categoria indica o que entra no repositório público pbms01/redea-arreio-evidencias.
+Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 71 entradas. Categoria indica o que entra no repositório público pbms01/redea-arreio-evidencias.
 
 
 ## A. Ato oficial (Lei 9.610, art. 8º, IV): cópia integral em PDF
@@ -31,7 +31,7 @@ Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 72 entradas.
 - CONSELHO NACIONAL DE JUSTIÇA. *Relatório de pesquisa*: inteligência artificial no Poder Judiciário nacional: mapeamento de projetos e iniciativas de IA. [Brasília, DF]: CNJ, nov. 2025. Disponível em: https://www.cnj.jus.br/wp-content/uploads/2025/12/relatorio-resultados-mapeamento-projetos-iniciativas.pdf. Acesso em: 8 dez. 2026.  
   URL: https://www.cnj.jus.br/wp-content/uploads/2025/12/relatorio-resultados-mapeamento-projetos-iniciativas.pdf
 
-## B. Preprint/depósito aberto: referência + link permanente (arXiv/Zenodo); cópia só se licença CC
+## B. Preprint/depósito aberto: referência + link permanente (arXiv); cópia só se licença CC
 
 - BARBASTE, Paul; DARRIGOL, Tristan; VU, Germain; WILTBERGER, Tom. *Harness engineering*: anatomy, architecture, and evolution of coding agents: a source-code study of eleven systems. [S. l.]: arXiv, 2026. Preprint arXiv:2609.00006v1. Disponível em: https://arxiv.org/abs/2609.00006. Acesso em: 8 dez. 2026.  
   URL: https://arxiv.org/abs/2609.00006
@@ -39,8 +39,6 @@ Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 72 entradas.
   URL: https://arxiv.org/abs/2405.14782
 - DEBENEDETTI, Edoardo et al. *Defeating prompt injections by design*. [S. l.]: arXiv, 2025. Preprint arXiv:2503.18813v2. Disponível em: https://arxiv.org/abs/2503.18813. Acesso em: 22 out. 2026.  
   URL: https://arxiv.org/abs/2503.18813
-- GAO, Leo et al. *A framework for few-shot language model evaluation*. Version 0.0.1. [S. l.]: Zenodo, 2 set. 2021. DOI: 10.5281/zenodo.5371629. Disponível em: https://zenodo.org/records/5371629. Acesso em: 9 dez. 2026.  
-  URL: https://zenodo.org/records/5371629 DOI: 10.5281/zenodo.5371629
 - KAPOOR, Sayash et al. *AI agents that matter*. [S. l.]: arXiv, 2024. Preprint arXiv:2407.01502v1. Disponível em: https://arxiv.org/abs/2407.01502. Acesso em: 8 dez. 2026.  
   URL: https://arxiv.org/abs/2407.01502
 - KARPAS, Ehud et al. *MRKL systems*: a modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning. [S. l.]: arXiv, 2022. Preprint arXiv:2205.00445. Disponível em: https://arxiv.org/abs/2205.00445. Acesso em: 8 dez. 2026.  
@@ -138,3 +136,53 @@ Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 72 entradas.
   URL: https://cognition.com/blog/multi-agents-working
 - YOUNG, Justin. Effective harnesses for long-running agents. *Anthropic Engineering*, [s. l.], 26 nov. 2025. Disponível em: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents. Acesso em: 22 out. 2026.  
   URL: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
+
+## Situação da coleta (3ª leva, 9 dez. 2026)
+
+Os dados completos (URL final, data, hash, licença, captura) estão em `registro.csv`. Hu, Liu, Magesh, Panickssery, Schick, Sclar, Sharma, Yang e Yao foram coletados no preprint do arXiv na versão citada; a versão publicada fica indicada na observação do registro. A entrada GAO et al. (lm-evaluation-harness, Zenodo) saiu do inventário porque foi retirada do artigo.
+
+| Referência | Identificador no registro | Situação |
+|---|---|---|
+| BARBASTE et al., Harness engineering: anatomy, architecture, and evolution of coding agents, arXiv:2609.00006v1 | `B-arxiv-2609.00006v1` | cópia em `fontes/B/` |
+| BIDERMAN et al., Lessons from the trenches on reproducible evaluation of language models, arXiv:2405.14782v3 | `B-arxiv-2405.14782v3` | cópia em `fontes/B/` |
+| HU; LU; CLUNE, Automated design of agentic systems, arXiv:2408.08435v2 | `B-arxiv-2408.08435v2` | cópia em `fontes/B/` |
+| KAPOOR et al., AI agents that matter, arXiv:2407.01502v1 | `B-arxiv-2407.01502v1` | só hash |
+| KARPAS et al., MRKL systems, arXiv:2205.00445v1 | `B-arxiv-2205.00445v1` | cópia em `fontes/B/` |
+| LIN et al., Agentic harness engineering, arXiv:2604.25850v5 | `B-arxiv-2604.25850v5` | só hash |
+| LIU et al., Lost in the middle, arXiv:2307.03172v3 | `B-arxiv-2307.03172v3` | só hash |
+| MAGESH et al., Hallucination-free? Assessing the reliability of leading AI legal research tools, arXiv:2405.20362v1 | `B-arxiv-2405.20362v1` | cópia em `fontes/B/` |
+| PANICKSSERY; BOWMAN; FENG, LLM evaluators recognize and favor their own generations, arXiv:2404.13076v1 | `B-arxiv-2404.13076v1` | cópia em `fontes/B/` |
+| SCHICK et al., Toolformer, arXiv:2302.04761v1 | `B-arxiv-2302.04761v1` | só hash |
+| SCLAR et al., Quantifying language models' sensitivity to spurious features in prompt design, arXiv:2310.11324v2 | `B-arxiv-2310.11324v2` | cópia em `fontes/B/` |
+| SHARMA et al., Towards understanding sycophancy in language models, arXiv:2310.13548v4 | `B-arxiv-2310.13548v4` | cópia em `fontes/B/` |
+| YANG et al., SWE-agent: agent-computer interfaces enable automated software engineering, arXiv:2405.15793v3 | `B-arxiv-2405.15793v3` | cópia em `fontes/B/` |
+| YAO et al., ReAct: synergizing reasoning and acting in language models, arXiv:2210.03629v3 | `B-arxiv-2210.03629v3` | cópia em `fontes/B/` |
+| ZHANG et al., Darwin Gödel Machine, arXiv:2505.22954v3 | `B-arxiv-2505.22954v3` | cópia em `fontes/B/` |
+| SHAVIT et al., Practices for governing agentic AI systems, OpenAI, 2023 (white paper) | `D-shavit-2023` | só hash |
+| STF, AP 2.822/DF, decisão monocrática do Min. Alexandre de Moraes (30/9/2026) | `A-stf-ap2822-decisao` | só hash |
+| CNJ, Nota Técnica 0004183-33.2026.2.00.0000, no Informativo de Jurisprudência do CNJ n. 9/2026, p. 3-4 | `A-cnj-nt-0004183` | cópia em `fontes/A/` |
+| CNJ, Relatório de pesquisa: IA no Poder Judiciário nacional, mapeamento de projetos e iniciativas (nov. 2025) | `A-cnj-relatorio-mapeamento-2025` | cópia em `fontes/A/` |
+| STJ, Informativo de Jurisprudência n. 585 (EDcl no MS 21.315/DF, Rel. Des. conv. Diva Malerbi) | `A-stj-informativo-585` | cópia em `fontes/A/` |
+| ANTHROPIC, Claude 3.7 Sonnet and Claude Code (24/2/2025) | `E-anthropic-claude-3-7-sonnet` | só hash, captura no Internet Archive |
+| ANTHROPIC, Claude Code settings (Claude Code Docs) | `E-claude-code-settings` | só hash, captura no Internet Archive |
+| ANTHROPIC, Deploy managed settings (Claude Code Docs) | `E-claude-code-managed-settings` | só hash, captura no Internet Archive |
+| ANTHROPIC, Introducing the Model Context Protocol (25/11/2024) | `E-anthropic-mcp` | só hash, captura no Internet Archive |
+| ANTHROPIC, Model deprecations (Claude Platform Docs) | `E-claude-model-deprecations` | só hash, captura no Internet Archive |
+| MARTIN; CEMAJ; COHEN, Scaling managed agents (Anthropic Engineering, 8/4/2026) | `E-anthropic-managed-agents` | só hash, captura no Internet Archive |
+| RAJASEKARAN, Harness design for long-running application development (Anthropic Engineering, 24/3/2026) | `E-anthropic-harness-design` | só hash, captura no Internet Archive |
+| SCHLUNTZ; ZHANG, Building effective agents (Anthropic Engineering, 19/12/2024) | `E-anthropic-building-effective-agents` | só hash, captura no Internet Archive |
+| YOUNG, Effective harnesses for long-running agents (Anthropic Engineering, 26/11/2025) | `E-anthropic-effective-harnesses` | só hash, captura no Internet Archive |
+| OPENAI, Function calling and other API updates (13/6/2023) | `E-openai-function-calling` | só hash, captura no Internet Archive |
+| LOPOPOLO, Harness engineering: leveraging Codex in an agent-first world (OpenAI, 11/2/2026) | `E-openai-harness-engineering` | só hash, captura no Internet Archive |
+| OPENTELEMETRY, Semantic conventions for generative AI (GitHub) | `E-otel-semconv-genai` | só hash, captura no Internet Archive |
+| GITHUB, What happens to forks when a repository is deleted or changes visibility? (GitHub Docs) | `E-github-docs-forks` | só hash, captura no Internet Archive |
+| HE, Defeating nondeterminism in LLM inference (Thinking Machines Lab, 10/9/2025) | `E-thinkingmachines-nondeterminism` | só hash, captura no Internet Archive |
+| LOBIANCO, Moraes multa advogado por comando oculto (Correio da Manhã, 1/10/2026) | `E-correiodamanha-moraes-multa` | só hash, sem captura no Internet Archive |
+| SORIA PARRA, MCP joins the Agentic AI Foundation (MCP Blog, 9/12/2025) | `E-mcp-blog-aaif` | só hash, captura no Internet Archive |
+| TJPB, Comando oculto em petição leva advogado a multa de R$ 32,8 mil (18/6/2026) | `E-tjpb-noticia-comando-oculto` | não obtida (desafio anti-robô; ver registro) |
+| TRF2, ApoIA: manual do usuário (2026b) | `E-trf2-apoia-manual` | só hash, captura no Internet Archive |
+| WATERS, Terminal intelligence: Google's Gemini CLI (PureAI, 25/6/2025) | `E-pureai-gemini-cli` | só hash, captura no Internet Archive |
+| WIGGERS, OpenAI debuts Codex CLI (TechCrunch, 16/4/2025) | `E-techcrunch-codex-cli` | só hash, captura no Internet Archive |
+| WILLISON, The lethal trifecta for AI agents (16/6/2025) | `E-willison-lethal-trifecta` | só hash, captura no Internet Archive |
+| YAN, Don't build multi-agents (Cognition, 12/6/2025) | `E-cognition-dont-build-multi-agents` | só hash, captura no Internet Archive |
+| YAN, Multi-agents: what's actually working (Cognition, 22/4/2026) | `E-cognition-multi-agents-working` | só hash, captura no Internet Archive |
