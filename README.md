@@ -1,6 +1,6 @@
 # Evidências de "A rédea é parte do arreio"
 
-Este repositório reúne o material que sustenta a seção IV do artigo "A rédea é parte do arreio: harnesses de agentes e a questão de quem controla a IA judicial", de Pedro Mourão, e permite ao leitor conferir cada remissão das notas 53 a 85 ao código-fonte do ApoIA e ao banco de prompts do Tribunal Regional Federal da 2ª Região.
+Este repositório reúne o material que sustenta a seção IV do artigo "A rédea é parte do arreio: harnesses de agentes e a questão de quem controla a IA judicial", de Pedro Mourão, e permite ao leitor conferir cada remissão das notas 56 a 88 ao código-fonte do ApoIA e ao banco de prompts do Tribunal Regional Federal da 2ª Região.
 
 ## O que o artigo afirma e o que este pacote prova
 
@@ -25,13 +25,13 @@ O GitHub registra o fork como derivado de victorfernandesraton/apoia, cópia de 
 
 | Caminho | O que é |
 |---|---|
-| `indice-notas.md` | Cada remissão das notas 53 a 85 com permalink no commit exato e as linhas citadas |
+| `indice-notas.md` | Cada remissão das notas 56 a 88 com permalink no commit exato e as linhas citadas |
 | `fontes/apoia`, `fontes/prompts` | Submódulos fixados nos commits citados (c50da5e e 0b092df), que apontam para as cópias públicas sem copiar o conteúdo |
 | `evidencias/github-api/` | Respostas da API pública do GitHub, capturadas em 9 dez. 2026, sem autenticação, para as fontes e para as demais cópias públicas encontradas; a de trf2-jus-br/apoia devolve 404 |
 | `fontes/` | Fontes do artigo lidas no original pelo autor, coletadas segundo `fontes/PROTOCOLO.md`: cópia integral dos atos oficiais e das obras com licença que permite redistribuição, e hash das demais, com origem, data e licença em `fontes/registro.csv` |
 | `evidencias/software-heritage.md` | Situação dos arquivamentos, snapshots e SWHID dos commits citados |
 | `evidencias/historico/` | Lista dos commits de terceiro ausentes do histórico oficial e o diff de lib/proc/process.ts entre f317327 e 753182a |
-| `evidencias/contagem-prompts-0b092df.txt` | Saída de `scripts/contar_prompts.py` (84 prompts: 4 padrão, 15 beta-teste, 46 ocultos, 19 sem marcação), base da nota 55 |
+| `evidencias/contagem-prompts-0b092df.txt` | Saída de `scripts/contar_prompts.py` (84 prompts: 4 padrão, 15 beta-teste, 46 ocultos, 19 sem marcação), base da nota 58 |
 | `scripts/` | Scripts que geram o índice, contam os prompts e refazem todas as verificações |
 | `MANIFEST.sha256` | Hash SHA-256 de cada arquivo do pacote |
 
@@ -57,4 +57,4 @@ Para conferir uma nota em particular, abra `indice-notas.md` e siga o permalink.
 
 ## Como citar
 
-A versão 1.0 deste pacote terá DOI no Zenodo, que será indicado aqui e na nota 56 do artigo.
+Cada versão deste pacote tem DOI próprio no Zenodo, indicado na nota metodológica do artigo e nas referências. A versão 1.0.2 corrige a numeração das notas, que passou de 53 a 85 para 56 a 88 depois que o artigo ganhou três notas antes da seção IV, sem mudar o conteúdo de cada remissão. Retira também do inventário cinco obras que o artigo deixou de citar (Di Pietro, Leveson, Matthias, Mello e Parasuraman), porque o pacote guarda apenas as fontes que o artigo usa.

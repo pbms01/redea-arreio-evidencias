@@ -1,4 +1,4 @@
-"""Gera indice-notas.md: cada referência a arquivo e linhas nas notas 53-85
+"""Gera indice-notas.md: cada referência a arquivo e linhas nas notas 56-88
 vira permalink com hash completo. A base (2026a, 2024, 2026c) é a última
 citada antes do caminho, que é como as notas ABNT encadeiam as remissões."""
 import json, re, subprocess, sys
@@ -16,7 +16,7 @@ def existe(repo, sha, path):
     return subprocess.run(['git', '-C', repo, 'cat-file', '-e', f'{sha}:{path}'], capture_output=True).returncode == 0
 def full(repo, short):
     return subprocess.run(['git', '-C', repo, 'rev-parse', short], capture_output=True, text=True).stdout.strip()
-out = ['# Índice das notas 53 a 85', '',
+out = ['# Índice das notas 56 a 88', '',
  'Cada linha liga a remissão da nota ao arquivo, no commit exato, com as linhas citadas. '
  'A coluna Conferido indica se o arquivo existe naquele commit nos clones usados pelo autor (gerado por scripts/gerar_indice.py). '
  'Remissões a prompts (2026c) apontam para trf2-jus-br/prompts, que não tem licença declarada e por isso não é redistribuído aqui.', '',
@@ -25,7 +25,7 @@ for n in sorted(notas, key=int):
     base = None
     for m in tok.finditer(notas[n]):
         if m.group(1): base = m.group(1); continue
-        if m.group(4) and n in ('72', '74', '85'):
+        if m.group(4) and n in ('75', '77', '88'):
             for c in filter(None, [m.group(4), m.group(5)]):
                 h = full(PROMPTS, c)
                 out.append(f'| {n} | commit | {c} | | https://github.com/trf2-jus-br/prompts/commit/{h} | {"sim" if h else "não"} |')
@@ -33,7 +33,7 @@ for n in sorted(notas, key=int):
         if m.group(4): continue
         path = m.group(2)
         linhas = re.sub(r',?\s*e?$', '', (m.group(3) or '').strip()).strip()
-        # Nas notas 80 e 81 a base (2026c) vem depois dos nomes de prompts.
+        # Nas notas 83 e 84 a base (2026c) vem depois dos nomes de prompts.
         if base == '2026a' and path.endswith('.md') and not path.startswith('prompts/'):
             base_local = '2026c'
         else:

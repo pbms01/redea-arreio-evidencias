@@ -20,9 +20,9 @@ No Software Heritage, o identificador de uma revisão Git é o próprio hash SHA
 | TRF2, 2026a | swh:1:rev:c50da5ebea3bd03731812d8fbaed5429c3e23977 | origin=https://github.com/pbms01/apoia |
 | TRF2, 2024 | swh:1:rev:f3173270e38b836a6a6f0900381918a08a6810ba | origin=https://github.com/pbms01/apoia |
 | TRF2, 2026c | swh:1:rev:0b092dffac50273aa665a924c5ed7dc4a7338ee0 | origin=https://github.com/trf2-jus-br/prompts |
-| nota 72 | swh:1:rev:71f8186bcd25cc44ea72553dfc29f9004e1b984d | origin=https://github.com/trf2-jus-br/prompts |
-| notas 74 e 85 | swh:1:rev:acc63d2725206f37e11aab613e8c3e379a1654e3 | origin=https://github.com/trf2-jus-br/prompts |
-| notas 74 e 85 | swh:1:rev:7123405e775e36888583eecdfd9333bd7eb32802 | origin=https://github.com/trf2-jus-br/prompts |
+| nota 75 | swh:1:rev:71f8186bcd25cc44ea72553dfc29f9004e1b984d | origin=https://github.com/trf2-jus-br/prompts |
+| notas 77 e 88 | swh:1:rev:acc63d2725206f37e11aab613e8c3e379a1654e3 | origin=https://github.com/trf2-jus-br/prompts |
+| notas 77 e 88 | swh:1:rev:7123405e775e36888583eecdfd9333bd7eb32802 | origin=https://github.com/trf2-jus-br/prompts |
 
 Forma de citação com contexto: `swh:1:rev:c50da5ebea3bd03731812d8fbaed5429c3e23977;origin=https://github.com/pbms01/apoia`.
 

@@ -63,18 +63,12 @@ Gerado em 9/12/2026 a partir das referências da minuta (rev 1046), 71 entradas.
 - BAINBRIDGE, Lisanne. Ironies of automation. *Automatica*, [s. l.], v. 19, n. 6, p. 775-779, 1983.
 - CITRON, Danielle Keats. Technological due process. *Washington University Law Review*, St. Louis, v. 85, n. 6, p. 1249-1313, 2008.
 - COBBE, Jennifer; VEALE, Michael; SINGH, Jatinder. Understanding accountability in algorithmic supply chains. *In*: ACM CONFERENCE ON FAIRNESS, ACCOUNTABILITY, AND TRANSPARENCY, 2023, Chicago. *Proceedings* [...]. New York: ACM, 2023. p. 1186-1197.
-- DI PIETRO, Maria Sylvia Zanella. *Direito administrativo*. 37. ed. Rio de Janeiro: Forense, 2024.
 - HU, Shengran; LU, Cong; CLUNE, Jeff. Automated design of agentic systems. *In*: INTERNATIONAL CONFERENCE ON LEARNING REPRESENTATIONS, 13., 2025, Singapura. *Proceedings* [...]. [S. l.]: ICLR, 2025.
-- LEVESON, Nancy G. A new accident model for engineering safer systems. *Safety Science*, [s. l.], v. 42, n. 4, p. 237-270, abr. 2004. Disponível em: http://sunnyday.mit.edu/accidents/safetyscience-single.pdf. Acesso em: 9 dez. 2026.  
-  URL: http://sunnyday.mit.edu/accidents/safetyscience-single.pdf
 - LIU, Nelson F. et al. Lost in the middle: how language models use long contexts. *Transactions of the Association for Computational Linguistics*, Cambridge, MA, v. 12, p. 157-173, 2024. DOI: https://doi.org/10.1162/tacl\_a\_00638.  
   URL: https://doi.org/10.1162/tacl\_a\_00638 DOI: https://doi.org/10.1162/tacl\_a\_00638
 - MAGESH, Varun et al. Hallucination-free? Assessing the reliability of leading AI legal research tools. *Journal of Empirical Legal Studies*, [s. l.], v. 22, n. 2, p. 216-242, 2025. DOI: https://doi.org/10.1111/jels.12413.  
   URL: https://doi.org/10.1111/jels.12413 DOI: https://doi.org/10.1111/jels.12413
-- MATTHIAS, Andreas. The responsibility gap: ascribing responsibility for the actions of learning automata. *Ethics and Information Technology*, [s. l.], v. 6, n. 3, p. 175-183, 2004.
-- MELLO, Celso Antônio Bandeira de. *Curso de direito administrativo*. 36. ed. Belo Horizonte: Fórum, 2023.
 - PANICKSSERY, Arjun; BOWMAN, Samuel R.; FENG, Shi. LLM evaluators recognize and favor their own generations. *Advances in Neural Information Processing Systems*, [s. l.], v. 37, 2024.
-- PARASURAMAN, Raja; SHERIDAN, Thomas B.; WICKENS, Christopher D. A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A: Systems and Humans*, [s. l.], v. 30, n. 3, p. 286-297, 2000.
 - PEREIRA, João Sergio dos Santos Soares. From artificial intelligence to institutional intelligence: the reorganization of judicial cognitive space and the governance of agentic systems in the judiciary. *Brazilian Journal of Law, Technology and Innovation*, [s. l.], v. 4, n. 2, p. 112-161, 2026. DOI: 10.59224/bjlti.v4i2.112-161. Disponível em: https://bjlti.com/revista/article/view/84. Acesso em: 9 dez. 2026.  
   URL: https://bjlti.com/revista/article/view/84 DOI: 10.59224/bjlti.v4i2.112-161
 - SANTONI DE SIO, Filippo; MECACCI, Giulio. Four responsibility gaps with artificial intelligence: why they matter and how to address them. *Philosophy & Technology*, [s. l.], v. 34, n. 4, p. 1057-1084, 2021.
